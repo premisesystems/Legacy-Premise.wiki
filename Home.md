@@ -1,0 +1,1 @@
+This release is free to all users.  It is a full version (formally called the 'Dealer Edition') with no license key or activation code restrictions.  This is the last currently planned release of Premise Home Control Software.
